@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
 <vivino-product-list>
 	<meta-data>
-		<feed-generation-date>2026-12-22T18:00:04.882639</feed-generation-date>
+		<feed-generation-date>2026-12-23T18:00:05.758615</feed-generation-date>
 	</meta-data>
 	<product>
 		<product-name>Cantina Bennati Bardolino Cornale 2024  Red</product-name>
@@ -40,7 +40,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/rosso-di-montalcino-camigliano/p</link>
-		<inventory-count>38</inventory-count>
+		<inventory-count>37</inventory-count>
 		<product-id>11028</product-id>
 	</product>
 	<product>
@@ -72,16 +72,6 @@
 		<link>https://www.grandeadega.com.br/brunello-di-montalcino-riserva-gualto-camigliano-docg/p</link>
 		<inventory-count>21</inventory-count>
 		<product-id>11054</product-id>
-	</product>
-	<product>
-		<product-name>Cantina Caldora Caldora Yume Montepulciano d'Abruzzo DOC 2020  Red</product-name>
-		<price>9999876.0</price>
-		<quantity-is-minimum>false</quantity-is-minimum>
-		<bottle_size>750 ml</bottle_size>
-		<bottle_quantity>1</bottle_quantity>
-		<link>https://www.grandeadega.com.br/caldora-yume-montepulciano-d-abruzzo-doc/p</link>
-		<inventory-count>0</inventory-count>
-		<product-id>11059</product-id>
 	</product>
 	<product>
 		<product-name>Cantina Caldora Caldora Sangiovese IGT 2023  Red</product-name>
@@ -230,7 +220,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/luccarelli-primitivo-puglia-igp/p</link>
-		<inventory-count>6815</inventory-count>
+		<inventory-count>6814</inventory-count>
 		<product-id>11425</product-id>
 	</product>
 	<product>
@@ -280,7 +270,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/luccarelli-rosso-puglia-igp/p</link>
-		<inventory-count>3796</inventory-count>
+		<inventory-count>3788</inventory-count>
 		<product-id>11442</product-id>
 	</product>
 	<product>
@@ -380,7 +370,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/corbelli-primitivo/p</link>
-		<inventory-count>8681</inventory-count>
+		<inventory-count>8634</inventory-count>
 		<product-id>11836</product-id>
 	</product>
 	<product>
@@ -390,7 +380,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/corbelli-sangiovese/p</link>
-		<inventory-count>4021</inventory-count>
+		<inventory-count>3970</inventory-count>
 		<product-id>11837</product-id>
 	</product>
 	<product>
@@ -400,7 +390,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/corbelli-nero-d-avola/p</link>
-		<inventory-count>2268</inventory-count>
+		<inventory-count>2243</inventory-count>
 		<product-id>11838</product-id>
 	</product>
 	<product>
@@ -410,7 +400,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/corbelli-montepulciano/p</link>
-		<inventory-count>2184</inventory-count>
+		<inventory-count>2154</inventory-count>
 		<product-id>11839</product-id>
 	</product>
 	<product>
@@ -420,7 +410,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-corbelli-pinot-grigio/p</link>
-		<inventory-count>11787</inventory-count>
+		<inventory-count>11637</inventory-count>
 		<product-id>11840</product-id>
 	</product>
 	<product>
@@ -430,7 +420,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/corbelli-chianti-docg/p</link>
-		<inventory-count>229</inventory-count>
+		<inventory-count>196</inventory-count>
 		<product-id>11841</product-id>
 	</product>
 	<product>
@@ -470,7 +460,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/porto-messias-tawny/p</link>
-		<inventory-count>4272</inventory-count>
+		<inventory-count>4268</inventory-count>
 		<product-id>12013</product-id>
 	</product>
 	<product>
@@ -530,7 +520,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/justino-s-madeira-3-anos-doce/p</link>
-		<inventory-count>3459</inventory-count>
+		<inventory-count>3429</inventory-count>
 		<product-id>12058</product-id>
 	</product>
 	<product>
@@ -540,7 +530,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/espumante-messias-bairrada-brut-milesime/p</link>
-		<inventory-count>964</inventory-count>
+		<inventory-count>961</inventory-count>
 		<product-id>12059</product-id>
 	</product>
 	<product>
@@ -590,7 +580,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/loios-branco/p</link>
-		<inventory-count>1073</inventory-count>
+		<inventory-count>1072</inventory-count>
 		<product-id>12112</product-id>
 	</product>
 	<product>
@@ -600,7 +590,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/loios-tinto/p</link>
-		<inventory-count>362</inventory-count>
+		<inventory-count>361</inventory-count>
 		<product-id>12113</product-id>
 	</product>
 	<product>
@@ -610,7 +600,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/marques-de-borba-colheita-branco/p</link>
-		<inventory-count>149</inventory-count>
+		<inventory-count>89</inventory-count>
 		<product-id>12114</product-id>
 	</product>
 	<product>
@@ -620,7 +610,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/marques-de-borba-colheita-tinto/p</link>
-		<inventory-count>8586</inventory-count>
+		<inventory-count>8430</inventory-count>
 		<product-id>12116</product-id>
 	</product>
 	<product>
@@ -630,7 +620,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/reguengos-doc-tinto/p</link>
-		<inventory-count>16410</inventory-count>
+		<inventory-count>16398</inventory-count>
 		<product-id>12118</product-id>
 	</product>
 	<product>
@@ -640,7 +630,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-reguengos-doc-branco/p</link>
-		<inventory-count>6978</inventory-count>
+		<inventory-count>6942</inventory-count>
 		<product-id>12119</product-id>
 	</product>
 	<product>
@@ -650,7 +640,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/monsaraz-doc-tinto/p</link>
-		<inventory-count>5835</inventory-count>
+		<inventory-count>5823</inventory-count>
 		<product-id>12120</product-id>
 	</product>
 	<product>
@@ -660,7 +650,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/reguengos-reserva-doc-tinto/p</link>
-		<inventory-count>6651</inventory-count>
+		<inventory-count>6637</inventory-count>
 		<product-id>12122</product-id>
 	</product>
 	<product>
@@ -670,7 +660,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/reguengos-garrafeira-dos-socios/p</link>
-		<inventory-count>978</inventory-count>
+		<inventory-count>982</inventory-count>
 		<product-id>12123</product-id>
 	</product>
 	<product>
@@ -680,7 +670,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/bom-juiz-reserva/p</link>
-		<inventory-count>8068</inventory-count>
+		<inventory-count>8067</inventory-count>
 		<product-id>12131</product-id>
 	</product>
 	<product>
@@ -790,7 +780,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/espumante-3b-rose/p</link>
-		<inventory-count>466</inventory-count>
+		<inventory-count>472</inventory-count>
 		<product-id>12569</product-id>
 	</product>
 	<product>
@@ -800,7 +790,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/joao-portugal-ramos-loureiro-vinho-verde/p</link>
-		<inventory-count>2777</inventory-count>
+		<inventory-count>2749</inventory-count>
 		<product-id>12189</product-id>
 	</product>
 	<product>
@@ -840,7 +830,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/reguengos-reserva-regia-colheita-branco/p</link>
-		<inventory-count>2361</inventory-count>
+		<inventory-count>2325</inventory-count>
 		<product-id>12205</product-id>
 	</product>
 	<product>
@@ -850,7 +840,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/regia-colheita-doc-alentejo-tinto/p</link>
-		<inventory-count>3818</inventory-count>
+		<inventory-count>3800</inventory-count>
 		<product-id>12209</product-id>
 	</product>
 	<product>
@@ -860,7 +850,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/quinta-do-penedo-doc-tinto/p</link>
-		<inventory-count>158</inventory-count>
+		<inventory-count>159</inventory-count>
 		<product-id>12211</product-id>
 	</product>
 	<product>
@@ -930,7 +920,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/marques-de-borba-vinhas-velhas-branco/p</link>
-		<inventory-count>347</inventory-count>
+		<inventory-count>346</inventory-count>
 		<product-id>12229</product-id>
 	</product>
 	<product>
@@ -940,7 +930,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/marques-de-borba-vinhas-velhas-tinto/p</link>
-		<inventory-count>279</inventory-count>
+		<inventory-count>283</inventory-count>
 		<product-id>12230</product-id>
 	</product>
 	<product>
@@ -1080,7 +1070,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/cava-don-roman-brut/p</link>
-		<inventory-count>8497</inventory-count>
+		<inventory-count>8428</inventory-count>
 		<product-id>14014</product-id>
 	</product>
 	<product>
@@ -1090,7 +1080,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/cava-semi-sec-don-roman/p</link>
-		<inventory-count>2006</inventory-count>
+		<inventory-count>1946</inventory-count>
 		<product-id>14015</product-id>
 	</product>
 	<product>
@@ -1100,7 +1090,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/marques-de-tomares-crianza/p</link>
-		<inventory-count>8171</inventory-count>
+		<inventory-count>8165</inventory-count>
 		<product-id>14016</product-id>
 	</product>
 	<product>
@@ -1130,7 +1120,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/pata-negra-tempranillo-cabernet-sauvignon/p</link>
-		<inventory-count>7510</inventory-count>
+		<inventory-count>7509</inventory-count>
 		<product-id>14048</product-id>
 	</product>
 	<product>
@@ -1140,7 +1130,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/marques-de-tomares-excellence/p</link>
-		<inventory-count>479</inventory-count>
+		<inventory-count>467</inventory-count>
 		<product-id>14050</product-id>
 	</product>
 	<product>
@@ -1150,7 +1140,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/pata-negra-oro/p</link>
-		<inventory-count>30136</inventory-count>
+		<inventory-count>29955</inventory-count>
 		<product-id>14055</product-id>
 	</product>
 	<product>
@@ -1230,7 +1220,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/chan-de-rosas-cuvee-especial-albarino/p</link>
-		<inventory-count>181</inventory-count>
+		<inventory-count>180</inventory-count>
 		<product-id>14142</product-id>
 	</product>
 	<product>
@@ -1240,7 +1230,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/pata-negra-reserva-tempranillo/p</link>
-		<inventory-count>397</inventory-count>
+		<inventory-count>396</inventory-count>
 		<product-id>14147</product-id>
 	</product>
 	<product>
@@ -1620,7 +1610,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/alfredo-roca-fincas-malbec/p</link>
-		<inventory-count>2376</inventory-count>
+		<inventory-count>2374</inventory-count>
 		<product-id>24033</product-id>
 	</product>
 	<product>
@@ -1640,7 +1630,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/roca-exclusivo-chenin-e-chardonnay/p</link>
-		<inventory-count>1124</inventory-count>
+		<inventory-count>1112</inventory-count>
 		<product-id>24062</product-id>
 	</product>
 	<product>
@@ -1650,7 +1640,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/alfredo-roca-fincas-pinot-noir/p</link>
-		<inventory-count>1665</inventory-count>
+		<inventory-count>1663</inventory-count>
 		<product-id>24064</product-id>
 	</product>
 	<product>
@@ -1710,7 +1700,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/reserva-familiar-tannat/p</link>
-		<inventory-count>225</inventory-count>
+		<inventory-count>222</inventory-count>
 		<product-id>25013</product-id>
 	</product>
 	<product>
@@ -1720,7 +1710,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/elegido-reserva-tinto/p</link>
-		<inventory-count>1243</inventory-count>
+		<inventory-count>1240</inventory-count>
 		<product-id>25016</product-id>
 	</product>
 	<product>
@@ -1860,7 +1850,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/nederburg-pinotage/p</link>
-		<inventory-count>2049</inventory-count>
+		<inventory-count>2043</inventory-count>
 		<product-id>51047</product-id>
 	</product>
 	<product>
@@ -1880,7 +1870,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/nederburg-baronne-cabernet-sauvignon-shiraz/p</link>
-		<inventory-count>22</inventory-count>
+		<inventory-count>21</inventory-count>
 		<product-id>51052</product-id>
 	</product>
 	<product>
@@ -1895,12 +1885,12 @@
 	</product>
 	<product>
 		<product-name>João Portugal Ramos Marquês de Borba Colheita Red Magnum 2023</product-name>
-		<price>215.9</price>
+		<price>9999876.0</price>
 		<quantity-is-minimum>false</quantity-is-minimum>
 		<bottle_size>1,5 L</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/marques-de-borba-colheita-tinto-magnum/p</link>
-		<inventory-count>3</inventory-count>
+		<inventory-count>0</inventory-count>
 		<product-id>12194</product-id>
 	</product>
 	<product>
@@ -2010,7 +2000,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/bodega-vieja-cabernet-sauvignon/p</link>
-		<inventory-count>7663</inventory-count>
+		<inventory-count>7662</inventory-count>
 		<product-id>14201</product-id>
 	</product>
 	<product>
@@ -2022,36 +2012,6 @@
 		<link>https://www.grandeadega.com.br/bodega-vieja-suave-tinto/p</link>
 		<inventory-count>4665</inventory-count>
 		<product-id>14204</product-id>
-	</product>
-	<product>
-		<product-name>Bodega Vieja Suave White 2025</product-name>
-		<price>34.9</price>
-		<quantity-is-minimum>false</quantity-is-minimum>
-		<bottle_size>750 ml</bottle_size>
-		<bottle_quantity>1</bottle_quantity>
-		<link>https://www.grandeadega.com.br/bodega-vieja-suave-branco/p</link>
-		<inventory-count>4738</inventory-count>
-		<product-id>14205</product-id>
-	</product>
-	<product>
-		<product-name>Filipa Pato Dinamica D.N.M.C. White 2022</product-name>
-		<price>180.9</price>
-		<quantity-is-minimum>false</quantity-is-minimum>
-		<bottle_size>750 ml</bottle_size>
-		<bottle_quantity>1</bottle_quantity>
-		<link>https://www.grandeadega.com.br/dinamica-d-n-m-c--branco/p</link>
-		<inventory-count>7</inventory-count>
-		<product-id>12916</product-id>
-	</product>
-	<product>
-		<product-name>Caves Messias Fortified Burton’s Tawny NV  do Fortified</product-name>
-		<price>61.9</price>
-		<quantity-is-minimum>false</quantity-is-minimum>
-		<bottle_size>750 ml</bottle_size>
-		<bottle_quantity>1</bottle_quantity>
-		<link>https://www.grandeadega.com.br/porto-burton-s-tawny/p</link>
-		<inventory-count>196</inventory-count>
-		<product-id>12315</product-id>
 	</product>
 	<product>
 		<product-name>Caves Messias Fortified Burton’s 10 Anos NV  do Fortified</product-name>
@@ -2130,7 +2090,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/nuestro-verdejo/p</link>
-		<inventory-count>560</inventory-count>
+		<inventory-count>559</inventory-count>
 		<product-id>14159</product-id>
 	</product>
 	<product>
@@ -2140,7 +2100,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/diaz-bayo-4u/p</link>
-		<inventory-count>721</inventory-count>
+		<inventory-count>716</inventory-count>
 		<product-id>14168</product-id>
 	</product>
 	<product>
@@ -2190,7 +2150,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-petit-vega-28-meses/p</link>
-		<inventory-count>1269</inventory-count>
+		<inventory-count>1257</inventory-count>
 		<product-id>14175</product-id>
 	</product>
 	<product>
@@ -2240,7 +2200,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/saludas-cosecha-tinto/p</link>
-		<inventory-count>13937</inventory-count>
+		<inventory-count>13935</inventory-count>
 		<product-id>14185</product-id>
 	</product>
 	<product>
@@ -2270,7 +2230,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/veuve-du-vernay-brut/p</link>
-		<inventory-count>298</inventory-count>
+		<inventory-count>157</inventory-count>
 		<product-id>21085</product-id>
 	</product>
 	<product>
@@ -2444,26 +2404,6 @@
 		<product-id>23257</product-id>
 	</product>
 	<product>
-		<product-name>Moillard Bourgogne Aligoté Long du Bois 2025  White</product-name>
-		<price>218.9</price>
-		<quantity-is-minimum>false</quantity-is-minimum>
-		<bottle_size>750 ml</bottle_size>
-		<bottle_quantity>1</bottle_quantity>
-		<link>https://www.grandeadega.com.br/moillard-bourgogne-aligote-long-du-bois/p</link>
-		<inventory-count>197</inventory-count>
-		<product-id>23264</product-id>
-	</product>
-	<product>
-		<product-name>Moillard Beaujolais Les Malvaux 2024  Red</product-name>
-		<price>156.9</price>
-		<quantity-is-minimum>false</quantity-is-minimum>
-		<bottle_size>750 ml</bottle_size>
-		<bottle_quantity>1</bottle_quantity>
-		<link>https://www.grandeadega.com.br/moillard-beaujolais-les-malvaux/p</link>
-		<inventory-count>278</inventory-count>
-		<product-id>23266</product-id>
-	</product>
-	<product>
 		<product-name>Moillard Chablis Premier Cru Beauroy NV  White</product-name>
 		<price>9999876.0</price>
 		<quantity-is-minimum>false</quantity-is-minimum>
@@ -2530,7 +2470,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/moillard-morgon-les-collines-cru-de-beaujolais-/p</link>
-		<inventory-count>179</inventory-count>
+		<inventory-count>174</inventory-count>
 		<product-id>23280</product-id>
 	</product>
 	<product>
@@ -2590,7 +2530,7 @@
 		<bottle_size>5 L</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/bag-in-box-olaria-tinto/p</link>
-		<inventory-count>4453</inventory-count>
+		<inventory-count>4353</inventory-count>
 		<product-id>12132</product-id>
 	</product>
 	<product>
@@ -2600,7 +2540,7 @@
 		<bottle_size>5 L</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/bag-in-box-olaria-branco/p</link>
-		<inventory-count>4339</inventory-count>
+		<inventory-count>4323</inventory-count>
 		<product-id>12149</product-id>
 	</product>
 	<product>
@@ -2650,7 +2590,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/terras-d-el-rei-tinto/p</link>
-		<inventory-count>22668</inventory-count>
+		<inventory-count>22666</inventory-count>
 		<product-id>12124</product-id>
 	</product>
 	<product>
@@ -2660,7 +2600,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/santa-carolina-reservado-cabernet-sauvignon/p</link>
-		<inventory-count>161209</inventory-count>
+		<inventory-count>161197</inventory-count>
 		<product-id>23001</product-id>
 	</product>
 	<product>
@@ -2670,7 +2610,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/messias-beiras-tinto/p</link>
-		<inventory-count>8067</inventory-count>
+		<inventory-count>8066</inventory-count>
 		<product-id>12001</product-id>
 	</product>
 	<product>
@@ -2690,7 +2630,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/olaria-suave-branco/p</link>
-		<inventory-count>3230</inventory-count>
+		<inventory-count>3224</inventory-count>
 		<product-id>12176</product-id>
 	</product>
 	<product>
@@ -2700,7 +2640,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/olaria-suave-tinto/p</link>
-		<inventory-count>38685</inventory-count>
+		<inventory-count>38673</inventory-count>
 		<product-id>12172</product-id>
 	</product>
 	<product>
@@ -2710,7 +2650,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/olaria-suave-rose/p</link>
-		<inventory-count>214</inventory-count>
+		<inventory-count>208</inventory-count>
 		<product-id>12244</product-id>
 	</product>
 	<product>
@@ -3070,7 +3010,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/altura-malbec/p</link>
-		<inventory-count>140</inventory-count>
+		<inventory-count>146</inventory-count>
 		<product-id>11561</product-id>
 	</product>
 	<product>
@@ -3090,7 +3030,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/norton-reserva-malbec/p</link>
-		<inventory-count>1416</inventory-count>
+		<inventory-count>1406</inventory-count>
 		<product-id>11563</product-id>
 	</product>
 	<product>
@@ -3120,7 +3060,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-norton-d-o-c--malbec/p</link>
-		<inventory-count>17152</inventory-count>
+		<inventory-count>17050</inventory-count>
 		<product-id>11566</product-id>
 	</product>
 	<product>
@@ -3200,7 +3140,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/porteno-malbec/p</link>
-		<inventory-count>1065</inventory-count>
+		<inventory-count>1049</inventory-count>
 		<product-id>11575</product-id>
 	</product>
 	<product>
@@ -3210,7 +3150,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/porteno-cabernet-sauvignon/p</link>
-		<inventory-count>11</inventory-count>
+		<inventory-count>10</inventory-count>
 		<product-id>11576</product-id>
 	</product>
 	<product>
@@ -3220,7 +3160,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/porteno-chardonnay/p</link>
-		<inventory-count>1817</inventory-count>
+		<inventory-count>1793</inventory-count>
 		<product-id>11577</product-id>
 	</product>
 	<product>
@@ -3230,7 +3170,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/porteno-suave-e-refrescante-tinto/p</link>
-		<inventory-count>1821</inventory-count>
+		<inventory-count>1833</inventory-count>
 		<product-id>11579</product-id>
 	</product>
 	<product>
@@ -3240,7 +3180,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/sexy-fish-blanc-de-blancs/p</link>
-		<inventory-count>5184</inventory-count>
+		<inventory-count>5189</inventory-count>
 		<product-id>11572</product-id>
 	</product>
 	<product>
@@ -3340,7 +3280,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/voga-merlot-terre-siciliane-igt/p</link>
-		<inventory-count>463</inventory-count>
+		<inventory-count>455</inventory-count>
 		<product-id>11526</product-id>
 	</product>
 	<product>
@@ -3460,7 +3400,7 @@
 		<bottle_size>1,5 L</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/luccarelli-primitivo-puglia-igp-magnum/p</link>
-		<inventory-count>44</inventory-count>
+		<inventory-count>38</inventory-count>
 		<product-id>35081</product-id>
 	</product>
 	<product>
@@ -3570,7 +3510,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/sexy-fish-rose/p</link>
-		<inventory-count>2945</inventory-count>
+		<inventory-count>2937</inventory-count>
 		<product-id>11588</product-id>
 	</product>
 	<product>
@@ -3580,7 +3520,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/truffle-hunter-leda-langhe-chardonnay-doc/p</link>
-		<inventory-count>214</inventory-count>
+		<inventory-count>226</inventory-count>
 		<product-id>12329</product-id>
 	</product>
 	<product>
@@ -4040,7 +3980,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-reguengos-selecao-branco-alentejo-doc/p</link>
-		<inventory-count>25</inventory-count>
+		<inventory-count>23</inventory-count>
 		<product-id>12349</product-id>
 	</product>
 	<product>
@@ -4050,7 +3990,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-pardalito-doc-vinho-verde/p</link>
-		<inventory-count>13721</inventory-count>
+		<inventory-count>13662</inventory-count>
 		<product-id>13057</product-id>
 	</product>
 	<product>
@@ -4150,7 +4090,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-norton-select-pinot-noir/p</link>
-		<inventory-count>2494</inventory-count>
+		<inventory-count>2482</inventory-count>
 		<product-id>11590</product-id>
 	</product>
 	<product>
@@ -4170,7 +4110,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-porteno-torrontes/p</link>
-		<inventory-count>16</inventory-count>
+		<inventory-count>22</inventory-count>
 		<product-id>11589</product-id>
 	</product>
 	<product>
@@ -4500,7 +4440,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-caliterra-reserva-malbec/p</link>
-		<inventory-count>21</inventory-count>
+		<inventory-count>19</inventory-count>
 		<product-id>23538</product-id>
 	</product>
 	<product>
@@ -4630,7 +4570,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-tabali-pedregoso-gran-reserva-chardonnay/p</link>
-		<inventory-count>148</inventory-count>
+		<inventory-count>136</inventory-count>
 		<product-id>23520</product-id>
 	</product>
 	<product>
@@ -4780,7 +4720,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-pardalito-rose/p</link>
-		<inventory-count>6046</inventory-count>
+		<inventory-count>6040</inventory-count>
 		<product-id>13058</product-id>
 	</product>
 	<product>
@@ -4790,7 +4730,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-pardalito-branco-doce/p</link>
-		<inventory-count>5427</inventory-count>
+		<inventory-count>5421</inventory-count>
 		<product-id>13059</product-id>
 	</product>
 	<product>
@@ -4910,7 +4850,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-tabali-pedregoso-gran-reserva-pinot-noir-rose/p</link>
-		<inventory-count>33</inventory-count>
+		<inventory-count>21</inventory-count>
 		<product-id>23522</product-id>
 	</product>
 	<product>
@@ -5180,7 +5120,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-moillard-petit-chablis-les-grappes-dor/p</link>
-		<inventory-count>1577</inventory-count>
+		<inventory-count>1517</inventory-count>
 		<product-id>23382</product-id>
 	</product>
 	<product>
@@ -5220,7 +5160,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-olaria-meio-seco-tinto/p</link>
-		<inventory-count>2730</inventory-count>
+		<inventory-count>2717</inventory-count>
 		<product-id>12562</product-id>
 	</product>
 	<product>
@@ -5370,7 +5310,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-montes-toscanini-reserva-familiar-merlot/p</link>
-		<inventory-count>208</inventory-count>
+		<inventory-count>207</inventory-count>
 		<product-id>25046</product-id>
 	</product>
 	<product>
@@ -5380,7 +5320,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-pata-negra-oro-branco/p</link>
-		<inventory-count>2667</inventory-count>
+		<inventory-count>2661</inventory-count>
 		<product-id>14090</product-id>
 	</product>
 	<product>
@@ -5390,17 +5330,17 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-pata-negra-oro-rose/p</link>
-		<inventory-count>1286</inventory-count>
+		<inventory-count>1280</inventory-count>
 		<product-id>14091</product-id>
 	</product>
 	<product>
 		<product-name>Pata Negra Reserva Cepas Viejas 2019  Red</product-name>
-		<price>9999876.0</price>
+		<price>83.9</price>
 		<quantity-is-minimum>false</quantity-is-minimum>
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-pata-negra-reserva-cepas-viejas/p</link>
-		<inventory-count>0</inventory-count>
+		<inventory-count>60</inventory-count>
 		<product-id>14092</product-id>
 	</product>
 	<product>
@@ -5500,7 +5440,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/luccarelli-primitivo-di-manduria-old-vines-dop/p</link>
-		<inventory-count>229</inventory-count>
+		<inventory-count>223</inventory-count>
 		<product-id>11444</product-id>
 	</product>
 	<product>
@@ -5600,7 +5540,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/marques-de-tomares-reserva/p</link>
-		<inventory-count>648</inventory-count>
+		<inventory-count>638</inventory-count>
 		<product-id>14031</product-id>
 	</product>
 	<product>
@@ -5630,7 +5570,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/marques-de-tomares-gran-reserva/p</link>
-		<inventory-count>5181</inventory-count>
+		<inventory-count>5193</inventory-count>
 		<product-id>14109</product-id>
 	</product>
 	<product>
@@ -5770,7 +5710,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/alfredo-roca-reserva-de-familia-malbec/p</link>
-		<inventory-count>1</inventory-count>
+		<inventory-count>37</inventory-count>
 		<product-id>24058</product-id>
 	</product>
 	<product>
@@ -5780,7 +5720,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/nederburg-rose/p</link>
-		<inventory-count>2481</inventory-count>
+		<inventory-count>2472</inventory-count>
 		<product-id>51044</product-id>
 	</product>
 	<product>
@@ -5820,7 +5760,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/bodega-vieja-sauvignon-blanc/p</link>
-		<inventory-count>4756</inventory-count>
+		<inventory-count>4764</inventory-count>
 		<product-id>14200</product-id>
 	</product>
 	<product>
@@ -5830,7 +5770,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/porto-burton-s-ruby/p</link>
-		<inventory-count>66</inventory-count>
+		<inventory-count>57</inventory-count>
 		<product-id>12314</product-id>
 	</product>
 	<product>
@@ -5960,7 +5900,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/moillard-chablis-coquillage-branco/p</link>
-		<inventory-count>2450</inventory-count>
+		<inventory-count>2330</inventory-count>
 		<product-id>23268</product-id>
 	</product>
 	<product>
@@ -6160,7 +6100,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/santa-carolina-reservado-cabernet-sauvignon-merlot-edicao-especial/p</link>
-		<inventory-count>35917</inventory-count>
+		<inventory-count>35923</inventory-count>
 		<product-id>23096</product-id>
 	</product>
 	<product>
@@ -6190,7 +6130,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-santa-carolina-reservado-shiraz/p</link>
-		<inventory-count>8775</inventory-count>
+		<inventory-count>8774</inventory-count>
 		<product-id>23077</product-id>
 	</product>
 	<product>
@@ -6200,7 +6140,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-santa-carolina-reservado-malbec/p</link>
-		<inventory-count>5407</inventory-count>
+		<inventory-count>5410</inventory-count>
 		<product-id>23079</product-id>
 	</product>
 	<product>
@@ -6360,7 +6300,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/espumante-asti-docg-dolce-millesimato-truffle-hunter-leda/p</link>
-		<inventory-count>904</inventory-count>
+		<inventory-count>901</inventory-count>
 		<product-id>12328</product-id>
 	</product>
 	<product>
@@ -6420,7 +6360,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/espumante-viva-la-vida-brut-rose/p</link>
-		<inventory-count>20</inventory-count>
+		<inventory-count>140</inventory-count>
 		<product-id>25672</product-id>
 	</product>
 	<product>
@@ -6430,27 +6370,27 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/espumante-viva-la-vida-brut/p</link>
-		<inventory-count>96</inventory-count>
+		<inventory-count>336</inventory-count>
 		<product-id>25671</product-id>
 	</product>
 	<product>
 		<product-name>Viva la Vida Sparkling Viva La Vida Moscatel White NV</product-name>
-		<price>9999876.0</price>
+		<price>79.9</price>
 		<quantity-is-minimum>false</quantity-is-minimum>
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/espumante-viva-la-vida-moscatel-branco/p</link>
-		<inventory-count>0</inventory-count>
+		<inventory-count>282</inventory-count>
 		<product-id>25673</product-id>
 	</product>
 	<product>
 		<product-name>Viva la Vida Sparkling Viva La Vida Moscatel Rosé NV</product-name>
-		<price>9999876.0</price>
+		<price>79.9</price>
 		<quantity-is-minimum>false</quantity-is-minimum>
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/espumante-viva-la-vida-moscatel-rose/p</link>
-		<inventory-count>0</inventory-count>
+		<inventory-count>54</inventory-count>
 		<product-id>25674</product-id>
 	</product>
 	<product>
@@ -6680,7 +6620,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/frisante-bacio-della-luna/p</link>
-		<inventory-count>3799</inventory-count>
+		<inventory-count>3785</inventory-count>
 		<product-id>25678</product-id>
 	</product>
 	<product>
@@ -6690,7 +6630,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-porto-intermares-ruby/p</link>
-		<inventory-count>52</inventory-count>
+		<inventory-count>46</inventory-count>
 		<product-id>12068</product-id>
 	</product>
 	<product>
@@ -6700,7 +6640,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-porto-intermares-tawny/p</link>
-		<inventory-count>1374</inventory-count>
+		<inventory-count>1368</inventory-count>
 		<product-id>12069</product-id>
 	</product>
 	<product>
@@ -6710,7 +6650,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-santa-carolina-reservado-carmenere/p</link>
-		<inventory-count>84336</inventory-count>
+		<inventory-count>84337</inventory-count>
 		<product-id>23048</product-id>
 	</product>
 	<product>
@@ -6740,7 +6680,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-truffle-hunter-leda-dolcetto-d-alba-doc/p</link>
-		<inventory-count>151</inventory-count>
+		<inventory-count>150</inventory-count>
 		<product-id>12333</product-id>
 	</product>
 	<product>
@@ -6790,7 +6730,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/frisante-lambrusco-villa-fabrizia-amabile-rose/p</link>
-		<inventory-count>1443</inventory-count>
+		<inventory-count>1449</inventory-count>
 		<product-id>11558</product-id>
 	</product>
 	<product>
@@ -6810,7 +6750,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-santa-carolina-reservado-chardonnay/p</link>
-		<inventory-count>25844</inventory-count>
+		<inventory-count>25841</inventory-count>
 		<product-id>23078</product-id>
 	</product>
 	<product>
@@ -6820,7 +6760,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-santa-carolina-reservado-sauvignon-blanc/p</link>
-		<inventory-count>20028</inventory-count>
+		<inventory-count>20026</inventory-count>
 		<product-id>23000</product-id>
 	</product>
 	<product>
@@ -6830,7 +6770,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-santa-carolina-reservado-merlot/p</link>
-		<inventory-count>17100</inventory-count>
+		<inventory-count>17088</inventory-count>
 		<product-id>23049</product-id>
 	</product>
 	<product>
@@ -6900,7 +6840,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-moillard-chablis-premier-cru/p</link>
-		<inventory-count>436</inventory-count>
+		<inventory-count>424</inventory-count>
 		<product-id>23290</product-id>
 	</product>
 	<product>
@@ -6915,12 +6855,12 @@
 	</product>
 	<product>
 		<product-name>Sparkling Viva la Vida Zero Álcool NV</product-name>
-		<price>9999876.0</price>
+		<price>64.9</price>
 		<quantity-is-minimum>false</quantity-is-minimum>
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/espumante-viva-la-vida-zero-alcool/p</link>
-		<inventory-count>0</inventory-count>
+		<inventory-count>258</inventory-count>
 		<product-id>25677</product-id>
 	</product>
 	<product>
@@ -7260,7 +7200,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/petit-vega-18-meses/p</link>
-		<inventory-count>635</inventory-count>
+		<inventory-count>623</inventory-count>
 		<product-id>14174</product-id>
 	</product>
 	<product>
@@ -7370,7 +7310,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/champagne-mandois-blanc-de-noirs/p</link>
-		<inventory-count>226</inventory-count>
+		<inventory-count>166</inventory-count>
 		<product-id>14191</product-id>
 	</product>
 	<product>
