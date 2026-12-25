@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
 <vivino-product-list>
 	<meta-data>
-		<feed-generation-date>2026-12-24T18:00:05.152081</feed-generation-date>
+		<feed-generation-date>2026-12-25T18:00:04.511711</feed-generation-date>
 	</meta-data>
 	<product>
 		<product-name>Cantina Bennati Bardolino Cornale 2024  Red</product-name>
@@ -1454,6 +1454,16 @@
 		<product-id>21710</product-id>
 	</product>
 	<product>
+		<product-name>Patriarche Héritage Red NV</product-name>
+		<price>75.9</price>
+		<quantity-is-minimum>false</quantity-is-minimum>
+		<bottle_size>750 ml</bottle_size>
+		<bottle_quantity>1</bottle_quantity>
+		<link>https://www.grandeadega.com.br/heritage-tinto/p</link>
+		<inventory-count>6</inventory-count>
+		<product-id>21711</product-id>
+	</product>
+	<product>
 		<product-name>Patriarche Héritage White NV</product-name>
 		<price>75.9</price>
 		<quantity-is-minimum>false</quantity-is-minimum>
@@ -1710,7 +1720,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/elegido-reserva-tinto/p</link>
-		<inventory-count>1238</inventory-count>
+		<inventory-count>1237</inventory-count>
 		<product-id>25016</product-id>
 	</product>
 	<product>
@@ -5360,7 +5370,7 @@
 		<bottle_size>750 ml</bottle_size>
 		<bottle_quantity>1</bottle_quantity>
 		<link>https://www.grandeadega.com.br/vinho-montes-toscanini-reserva-familiar-merlot/p</link>
-		<inventory-count>205</inventory-count>
+		<inventory-count>204</inventory-count>
 		<product-id>25046</product-id>
 	</product>
 	<product>
